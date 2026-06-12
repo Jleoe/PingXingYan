@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>zeno pic Legal</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0f1115;
+      --panel: #171b22;
+      --text: #f5f1e8;
+      --muted: #b8b2a8;
+      --accent: #dc5412;
+      --line: rgba(255,255,255,.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #26201c 0, var(--bg) 46%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      width: min(860px, calc(100vw - 32px));
+      margin: 0 auto;
+      padding: 56px 0;
+    }
+    header {
+      padding: 32px;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: rgba(23,27,34,.88);
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(32px, 6vw, 56px);
+      line-height: 1.08;
+      letter-spacing: 0;
+    }
+    p { margin: 0; color: var(--muted); }
+    nav.cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 22px;
+    }
+    a {
+      display: block;
+      color: var(--text);
+      text-decoration: none;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: rgba(255,255,255,.06);
+    }
+    a strong { display: block; color: var(--accent); margin-bottom: 4px; }
+    .language-switch {
+      display: flex;
+      gap: 8px;
+      justify-content: flex-end;
+      margin-bottom: 18px;
+    }
+    .language-switch a {
+      display: inline-flex;
+      width: auto;
+      padding: 7px 11px;
+      border-radius: 999px;
+      font-size: 13px;
+    }
+    footer { margin-top: 28px; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="language-switch" aria-label="Language switch">
+      <a href="./index.html">中文</a>
+      <a href="./index-en.html">English</a>
+    </div>
+    <header>
+      <h1>zeno pic</h1>
+      <p>zeno pic is an iPhone app for generating local Magic Eye / single-image autostereogram artwork. You can review the app's Privacy Policy and Terms of Use here.</p>
+      <nav class="cards" aria-label="Legal documents">
+        <a href="./privacy-en.html">
+          <strong>Privacy Policy</strong>
+          Learn how the app handles text, images, photo-save permissions, and feedback information.
+        </a>
+        <a href="./terms-en.html">
+          <strong>Terms of Use</strong>
+          Learn about the service, usage rules, content responsibilities, and limitations.
+        </a>
+      </nav>
+    </header>
+    <footer>© 2026 zeno pic. Last updated: June 12, 2026.</footer>
+  </main>
+</body>
+</html>

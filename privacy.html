@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>zeno pic 隐私政策</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #101114;
+      --paper: #fbf7ec;
+      --text: #171717;
+      --muted: #686057;
+      --accent: #d85112;
+      --line: #e6dccb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+    }
+    main {
+      width: min(880px, calc(100vw - 28px));
+      margin: 0 auto;
+      padding: 38px 0;
+    }
+    article {
+      background: var(--paper);
+      border-radius: 22px;
+      padding: clamp(24px, 5vw, 52px);
+    }
+    h1 { margin: 0 0 8px; font-size: clamp(32px, 6vw, 48px); line-height: 1.12; letter-spacing: 0; }
+    h2 { margin: 30px 0 10px; font-size: 21px; line-height: 1.28; letter-spacing: 0; }
+    p, li { font-size: 16px; }
+    p { margin: 10px 0; }
+    ul { padding-left: 22px; }
+    a { color: var(--accent); }
+    .meta, .muted { color: var(--muted); }
+    .language-switch {
+      display: flex;
+      gap: 8px;
+      justify-content: flex-end;
+      margin-bottom: 20px;
+    }
+    .language-switch a {
+      display: inline-flex;
+      padding: 7px 11px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--text);
+      text-decoration: none;
+      font-size: 13px;
+      background: rgba(216,81,18,.08);
+    }
+    .notice {
+      margin: 22px 0;
+      padding: 16px 18px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: rgba(216,81,18,.08);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <nav class="language-switch" aria-label="语言切换">
+        <a href="./privacy.html">中文</a>
+        <a href="./privacy-en.html">English</a>
+      </nav>
+      <h1>zeno pic 隐私政策</h1>
+      <p class="meta">生效日期：2026 年 6 月 12 日</p>
+      <p class="notice">本隐私政策适用于 zeno pic iOS App。zeno pic 是一款在用户设备本地生成 Magic Eye / 单图自立体图片的工具。我们遵循最小必要原则处理信息，核心生成过程不依赖账号登录、云端上传或服务器计算。</p>
+
+      <h2>1. 个人信息处理者</h2>
+      <p>zeno pic 由应用开发者运营并作为个人信息处理者。若你对本隐私政策、个人信息处理规则或个人信息权利行使有任何问题，可以通过邮箱联系我们：<a href="mailto:zplayerfeedback@gmail.com">zplayerfeedback@gmail.com</a>。</p>
+
+      <h2>2. 我们处理的信息及处理目的</h2>
+      <p>zeno pic 围绕本地图像生成提供服务。根据你实际使用的功能，我们可能处理以下信息：</p>
+      <ul>
+        <li>隐藏内容：你在 App 中输入的文字、数字或符号，用于生成 Magic Eye 隐藏内容。</li>
+        <li>用户选择的图片：你主动通过系统图片选择器选择的图片，用于提取主体轮廓或剪影并生成隐藏图。</li>
+        <li>生成参数：字体、纹理、字号、位置、字距、视差间距、立体厚度、输出尺寸、辅助点开关、语言偏好等，用于生成和展示图片。</li>
+        <li>生成结果：你在 App 内生成的图片，以及你主动保存到系统相册的图片。</li>
+        <li>反馈信息：当你主动通过邮件联系我们时，邮件地址、邮件内容以及邮件中由你主动提供的信息。</li>
+      </ul>
+      <p>除反馈邮件外，上述隐藏内容、用户选择的图片、生成参数和生成结果默认在你的设备本地处理。我们不会主动将其上传到自建服务器。</p>
+
+      <h2>3. 本地生成和图片处理规则</h2>
+      <p>zeno pic 的核心功能是在设备本地生成 Magic Eye / 单图自立体图片。文字模式会在本地将你输入的文字转换为生成图。图片模式会在本地尝试将你主动选择的图片转换为主体轮廓或剪影，用于生成隐藏效果。</p>
+      <p>图片模式属于实验性功能，处理目的仅限于生成当前图片效果。zeno pic 不会把图片模式解释为完整照片复原、真实深度重建或身份识别服务。</p>
+
+      <h2>4. 系统权限使用</h2>
+      <p>zeno pic 不会在首次启动时请求全量相册读取权限、摄像头、定位、通讯录或通知权限。</p>
+      <ul>
+        <li>图片选择：当你主动选择图片时，App 使用 iOS 系统图片选择器，由系统完成授权和选择过程。App 仅获得你主动选择的图片。</li>
+        <li>保存到相册：当你主动点击“保存到相册”时，App 会请求 iOS 添加照片权限，用于把当前生成图保存到系统相册。若你拒绝授权，App 不会保存图片。</li>
+        <li>系统邮件：如你主动发送反馈邮件，系统邮件 App 会处理发送过程。</li>
+      </ul>
+
+      <h2>5. 信息存储和保存期限</h2>
+      <p>隐藏文字、生成参数和语言偏好通常保存在你的设备本地或 App 状态中，用于维持当前使用体验。你可以通过修改设置、清除输入、删除 App 或系统设置清除相关本地数据。</p>
+      <p>你主动保存到系统相册的生成图由 iOS 照片图库管理。你可以在照片 App 中查看、分享或删除。卸载 zeno pic 不会自动删除已经保存到系统相册的图片。</p>
+      <p>反馈邮件由邮件服务保存。我们仅在处理反馈、定位问题、回应请求或维护必要沟通记录所需期间保存相关邮件。</p>
+
+      <h2>6. 信息共享、转让和公开披露</h2>
+      <p>我们不会出售你的个人信息。除以下情形外，我们不会向第三方共享、转让或公开披露你的个人信息：</p>
+      <ul>
+        <li>获得你的明确同意或由你主动操作，例如你自行保存、分享或发送生成图片。</li>
+        <li>为实现你主动使用的系统功能，例如 Apple 提供的系统相册、图片选择器、邮件、App Store 或系统权限管理。</li>
+        <li>根据法律法规、司法机关、行政机关或监管要求需要提供。</li>
+        <li>为保护用户、我们或他人的合法权益，且在法律允许范围内确有必要。</li>
+      </ul>
+      <p>当前版本未接入广告 SDK、统计 SDK、第三方登录、第三方支付或自建云端图像处理服务。</p>
+
+      <h2>7. 跨境传输</h2>
+      <p>zeno pic 的核心生成数据默认在你的设备本地处理，不主动向境外服务器传输。你使用 Apple 系统服务、App Store、iCloud、系统邮件或其他由你自行选择的第三方服务时，相关数据处理和可能的跨境传输由对应服务提供方按照其规则处理。</p>
+
+      <h2>8. 你的个人信息权利</h2>
+      <p>你可以依法行使访问、复制、更正、补充、删除、撤回同意、注销或要求解释个人信息处理规则等权利。由于 zeno pic 当前不提供账号系统，多数生成数据保存在你的设备本地，你可以直接在设备上删除或卸载 App，或在照片 App 中删除已保存图片。</p>
+      <p>如你希望我们处理与反馈邮件相关的访问、更正或删除请求，可以通过本政策中的邮箱联系我们。我们会在验证必要信息后，在法律法规要求的期限内处理；需要人工处理的，一般不超过 15 个工作日。</p>
+
+      <h2>9. 未成年人保护</h2>
+      <p>zeno pic 不专门面向未满 14 周岁的儿童提供服务。未成年人使用本 App 应取得监护人同意并在监护人指导下使用。若监护人认为未成年人向我们提供了个人信息，可以通过本政策中的邮箱联系我们处理。</p>
+
+      <h2>10. 信息安全</h2>
+      <p>我们会根据现有技术能力采取合理措施保护 App 内数据安全，包括尽量减少数据收集、优先本地处理、避免不必要的网络上传和限制权限请求。请你妥善管理自己的设备、Apple ID、系统相册、iCloud、邮件账号和分享对象。</p>
+      <p>如发生可能影响你权益的个人信息安全事件，我们将按照法律法规要求采取补救措施，并在必要时通过合理方式告知受影响用户。</p>
+
+      <h2>11. 政策更新</h2>
+      <p>我们可能根据功能变化、法律法规、平台政策或运营需要更新本隐私政策。更新后的政策会通过本页面展示，并以页面中的生效日期为准。若更新涉及个人信息处理目的、方式或范围的重大变化，我们会以适当方式提醒你阅读。</p>
+
+      <h2>12. 联系我们</h2>
+      <p>如果你对本隐私政策、个人信息处理活动或权利行使有任何问题，可以发送邮件至：<a href="mailto:zplayerfeedback@gmail.com">zplayerfeedback@gmail.com</a>。</p>
+    </article>
+  </main>
+</body>
+</html>
